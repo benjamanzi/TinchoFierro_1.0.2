@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b5r5bf835a5p6"]
+
+[ext_resource type="Texture2D" uid="uid://d28basaas01lp" path="res://Assets/sprites/Objects/cartel_cuidado_plantas.png" id="1_yq570"]
+
+[node name="Sprite2D" type="Sprite2D"]
+
+[node name="CartelCuidadoPlantas" type="Sprite2D" parent="."]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_yq570")

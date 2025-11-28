@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://djkiyp6hekgm8"]
+
+[ext_resource type="Texture2D" uid="uid://cimndubnbo1yp" path="res://Assets/sprites/BG/cielo/nube2-removebg-preview.png" id="1_nah7a"]
+
+[node name="Nube1" type="Sprite2D"]
+
+[node name="Nube2-removebg-preview" type="Sprite2D" parent="."]
+scale = Vector2(3, 3)
+texture = ExtResource("1_nah7a")

@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://bl7153kxckqe6"]
+
+[ext_resource type="Script" uid="uid://r4e0v4lcrvor" path="res://Objetos/Hiedra Venenosa/arbusto_venenoso_1.gd" id="1_1hb6u"]
+[ext_resource type="Texture2D" uid="uid://ch68mh03xiau3" path="res://Assets/sprites/Plants/Bushes/3.png" id="1_acklm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1hb6u"]
+size = Vector2(27, 7)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ymjyl"]
+radius = 5.0
+height = 18.0
+
+[node name="ArbustoVenenoso" type="Area2D" groups=["enemigos"]]
+scale = Vector2(6, 6)
+script = ExtResource("1_1hb6u")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_acklm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 3.5)
+shape = SubResource("RectangleShape2D_1hb6u")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(0, -2)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_ymjyl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckwlnl3nkso1d"]
+
+[ext_resource type="Texture2D" uid="uid://d3thkgjbre6ja" path="res://Assets/sprites/BG/fondo_menu_atardecer.png" id="1_lti8b"]
+
+[node name="Menu" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="FondoMenuAtardecer" type="Sprite2D" parent="."]
+position = Vector2(856, 509)
+scale = Vector2(1.11, 1)
+texture = ExtResource("1_lti8b")

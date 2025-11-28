@@ -1,0 +1,256 @@
+[gd_scene load_steps=50 format=3 uid="uid://byc5307iwy6ac"]
+
+[ext_resource type="Script" uid="uid://chvgf8gxbmxh7" path="res://Jugador/jugador.gd" id="1_aksi5"]
+[ext_resource type="Texture2D" uid="uid://cfn1u42lqc7dq" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (1).png" id="2_05s36"]
+[ext_resource type="Texture2D" uid="uid://bjfdgdcwqmyl5" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (1).png" id="2_kv7eb"]
+[ext_resource type="Texture2D" uid="uid://bkr471btptgpm" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (2).png" id="3_of0nl"]
+[ext_resource type="Texture2D" uid="uid://c6py5qfsrfrf8" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (2).png" id="3_otjcs"]
+[ext_resource type="Texture2D" uid="uid://dqi1gcmn8lbj4" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (3).png" id="4_5str6"]
+[ext_resource type="Texture2D" uid="uid://ed1v1k15trj6" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (3).png" id="4_act7x"]
+[ext_resource type="Texture2D" uid="uid://ditmqg0wuwi85" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (4).png" id="5_42yw8"]
+[ext_resource type="Texture2D" uid="uid://b1aepltw5lpl4" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (4).png" id="5_a6eom"]
+[ext_resource type="Texture2D" uid="uid://bduvrg3ilxvdd" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (5).png" id="6_0fjhn"]
+[ext_resource type="Texture2D" uid="uid://by7nn80tv4880" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (5).png" id="6_umhy0"]
+[ext_resource type="Texture2D" uid="uid://dukdf41y06uu7" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (6).png" id="7_1nyh5"]
+[ext_resource type="Texture2D" uid="uid://btrdyeoblrkkr" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (6).png" id="7_p1b0u"]
+[ext_resource type="Texture2D" uid="uid://b16ypqb6mbv1i" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (7).png" id="8_2u0y0"]
+[ext_resource type="Texture2D" uid="uid://ce0qbhxy70rq5" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Melee (7).png" id="8_t0f0n"]
+[ext_resource type="Texture2D" uid="uid://dvrt4ejxw23xu" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (8).png" id="9_4dakl"]
+[ext_resource type="Texture2D" uid="uid://nva31r2ler5x" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (1).png" id="9_kkudl"]
+[ext_resource type="Texture2D" uid="uid://c5505pe4mul4p" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (9).png" id="10_7wepi"]
+[ext_resource type="Texture2D" uid="uid://bp3aopagy8h1m" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (2).png" id="10_qb1pc"]
+[ext_resource type="Texture2D" uid="uid://bk38doex87toh" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Idle (10).png" id="11_431oj"]
+[ext_resource type="Texture2D" uid="uid://ds7ga3ocqsb66" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (3).png" id="11_gnid2"]
+[ext_resource type="Texture2D" uid="uid://ctejl7u2ykdpb" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (4).png" id="12_3xt8p"]
+[ext_resource type="Texture2D" uid="uid://d3qmipfhrf5og" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (5).png" id="13_vness"]
+[ext_resource type="Texture2D" uid="uid://p3oujoyb3a2v" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (6).png" id="14_5wfdr"]
+[ext_resource type="Texture2D" uid="uid://bwn72hpkrg3mp" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (7).png" id="15_5kaka"]
+[ext_resource type="Texture2D" uid="uid://c1j8vxi5jdype" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (8).png" id="16_h1i44"]
+[ext_resource type="Texture2D" uid="uid://nqkkejac3us1" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (9).png" id="17_lyxud"]
+[ext_resource type="Texture2D" uid="uid://ck1qmvyq4b78c" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Dead (10).png" id="18_22wsf"]
+[ext_resource type="Texture2D" uid="uid://c06wa6kmbxej3" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Hurt.png" id="20_otjcs"]
+[ext_resource type="Texture2D" uid="uid://ripaeogbmj8n" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (1).png" id="29_kw61c"]
+[ext_resource type="Texture2D" uid="uid://bkmo0yn8t68p1" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (2).png" id="30_6mnul"]
+[ext_resource type="Texture2D" uid="uid://btg1aph0axhwj" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (3).png" id="31_37uv7"]
+[ext_resource type="Texture2D" uid="uid://hwr1l7v2bp03" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (5).png" id="32_fscjy"]
+[ext_resource type="Texture2D" uid="uid://70vv7a5wl0x5" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (4).png" id="33_jytxd"]
+[ext_resource type="Texture2D" uid="uid://bx5twfyo7tts7" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (6).png" id="34_p5jut"]
+[ext_resource type="Texture2D" uid="uid://dhef05i8mrduq" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (7).png" id="35_3glr7"]
+[ext_resource type="Texture2D" uid="uid://c1ltmh1inpl2w" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (8).png" id="36_4gnii"]
+[ext_resource type="Texture2D" uid="uid://dxw62a65uwumq" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (9).png" id="37_sbpm2"]
+[ext_resource type="Texture2D" uid="uid://ctqbm8to7wq6v" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Jump (10).png" id="38_ded30"]
+[ext_resource type="Texture2D" uid="uid://bwdqo5x5m8ckh" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (1).png" id="39_i1umc"]
+[ext_resource type="Texture2D" uid="uid://cvfeop8d6jc3w" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (2).png" id="40_p10rj"]
+[ext_resource type="Texture2D" uid="uid://ciyevx4uq8crp" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (3).png" id="41_xfft0"]
+[ext_resource type="Texture2D" uid="uid://sojfycaaar1m" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (4).png" id="42_sdx7o"]
+[ext_resource type="Texture2D" uid="uid://h3gaxumwebve" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (5).png" id="43_026pf"]
+[ext_resource type="Texture2D" uid="uid://by6ge7cwxubwv" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (6).png" id="44_i18bw"]
+[ext_resource type="Texture2D" uid="uid://uf0n37xjxylb" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (7).png" id="45_o0h7j"]
+[ext_resource type="Texture2D" uid="uid://c3gc0pr2nu20k" path="res://Assets/sprites/Player&NPC/TempleRunGirl/Run (8).png" id="46_ptp37"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aksi5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_kv7eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_otjcs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5str6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_42yw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_umhy0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1nyh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t0f0n")
+}],
+"loop": false,
+"name": &"Attack",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_kkudl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qb1pc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_gnid2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3xt8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vness")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5wfdr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_5kaka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_h1i44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_lyxud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_22wsf")
+}],
+"loop": false,
+"name": &"Death",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_05s36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_otjcs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_of0nl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_otjcs")
+}, {
+"duration": 0.5,
+"texture": ExtResource("4_act7x")
+}],
+"loop": true,
+"name": &"Hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_05s36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_of0nl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_act7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_a6eom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0fjhn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p1b0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2u0y0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4dakl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7wepi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_431oj")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_kw61c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6mnul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_37uv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_fscjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_jytxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_p5jut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3glr7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_4gnii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_sbpm2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ded30")
+}],
+"loop": true,
+"name": &"Jump",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_i1umc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_p10rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_xfft0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_sdx7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_026pf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_i18bw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_o0h7j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_ptp37")
+}],
+"loop": true,
+"name": &"Walk",
+"speed": 13.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kv7eb"]
+height = 33.0
+
+[node name="Jugador" type="CharacterBody2D" groups=["jugador"]]
+script = ExtResource("1_aksi5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.07, 0.07)
+sprite_frames = SubResource("SpriteFrames_aksi5")
+animation = &"Idle"
+autoplay = "Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.5, 0.5)
+shape = SubResource("CapsuleShape2D_kv7eb")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.4, 0.4)
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
